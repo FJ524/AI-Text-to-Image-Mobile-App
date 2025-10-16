@@ -2,11 +2,6 @@
 
 __This application allows you to generate images from text using React Native, Expo, React Navigation, and the Hugging Face.js AI model. Users can enter the desired text in the text input screen and the application converts this text into an image using an AI model. The generated image is displayed in the application.__
 
-### Video
-https://github.com/halilxibrahim/ImageAI-App/assets/54751699/c096f0c9-ccb9-4402-ac2c-007c890b7d55
-
-
-
 ### Features:
 
 - Login Screen: Allows users to log in to the application.
@@ -63,11 +58,3 @@ The generated image will be displayed in the application.
 
 This application is for example purposes. You can customize the application according to your needs.
 To develop the application, you need to have knowledge of React Native, Expo, React Navigation, and Hugging Face.js.
-
-### Contributing
-
-We welcome your contributions! Please submit a pull request for new features or create a branch to fix bugs.
-
-### License
-
-This project is licensed under the MIT License. See the LICENSE file for more information.
